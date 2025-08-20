@@ -1,0 +1,33 @@
+# 🛡️ Enterprise Network Scanner - Minimal Dependencies (Windows Compatible)
+
+# Core Network Scanning
+python-nmap==0.7.1
+scapy==2.5.0
+netaddr==0.10.1
+requests==2.31.0
+
+# PDF Report Generation
+reportlab==4.0.4
+jinja2==3.1.2
+
+# Web UI Framework
+flask==2.3.3
+flask-socketio==5.3.6
+flask-cors==4.0.0
+
+# Database & Storage
+sqlalchemy==2.0.21
+
+# Enterprise Features
+psutil==5.9.6
+
+# Utilities & Logging
+colorama==0.4.6
+rich==13.6.0
+click==8.1.7
+python-dotenv==1.0.0
+schedule==1.2.0
+
+# Testing & Quality
+pytest==7.4.3
+black==23.9.1

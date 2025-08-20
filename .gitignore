@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test / coverage
+.coverage*
+htmlcov/
+.pytest_cache/
+
+# Project-specific excludes
+# Executables and installers
+*.exe
+*.bat
+
+# Documents not meant for source control
+*.doc
+*.docx
+*.pdf
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Byte-compiled caches already handled above, but ensure any nested caches are excluded
+**/__pycache__/
+
+# Databases and generated data
+Project_2_Network_Scanner/database/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
